@@ -21,7 +21,7 @@ company-response.md (in each repo — intelligence UP)
 
 ## What Flows Down (company-feed.md)
 
-- Company milestones (NVIDIA approved, GST done, patents filed)
+- Company milestones (NVIDIA approved, GST done, cloud credits secured)
 - Available resources (cloud credits, tools, discounts)
 - Cross-product decisions (email domain, tier hierarchy, issue ID format)
 - CEO Directives (assigned tasks from COO dashboard)

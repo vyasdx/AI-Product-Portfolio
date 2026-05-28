@@ -6,7 +6,7 @@
 |------|-----------|
 | Mar 24 | Company incorporated — NiyamKavach AI Labs Pvt Ltd |
 | Mar-Apr | First 4 products shipped (DisciplineM, Bloometrics, VidyaSutra, GEO Audit) |
-| Apr | 3 Indian patent applications filed (TEE security architectures) |
+| Apr | DPIIT Startup Recognition application submitted |
 | Apr 27 | DPIIT Startup Recognition granted (DIPP259278) |
 | May 04 | DPIIT recognition confirmed |
 | May 08 | VoiceForgeAI onboarded (product #17) |
@@ -38,7 +38,7 @@
 | Total monthly burn | < ₹20,000 |
 | Infrastructure cost | $5/month |
 | Issue IDs tracked | 530+ |
-| Patents filed | 3 |
+| Competitions active | 3 (Hackathon + Award + Datathon) |
 | AI agents running 24/7 | 5 |
 | NVIDIA products registered | 7 |
 | Potential cloud credits | $455,000+ |

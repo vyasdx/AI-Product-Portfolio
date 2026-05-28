@@ -1,6 +1,6 @@
-# Vedavyas Vayalpadu
+# VEDAVYAS VAYALPADU
 
-**AI Product Builder | 14 Years Enterprise Infrastructure | Solo Founder**
+**Senior Technical Lead — Infrastructure Engineer | Production AI Systems Development**
 
 Bengaluru, India
 
@@ -8,47 +8,72 @@ Bengaluru, India
 
 ---
 
-## What I Build Now
+## About Me
 
-Solo founder building AI-powered SaaS products across FinTech, EdTech, HR-Tech, and DevTools. 13 products shipped in under 90 days using Claude and Codex as development partners. Total operational burn: under ₹20K/month.
+I am a senior engineer with 14 years of experience running large-scale Linux and AIX environments on-premises and on Azure — across IBM AIX, SUSE Linux, IBM Power HA, Pacemaker, and GPFS clusters.
 
-## Enterprise Background (14 Years)
+I have delivered projects that most engineers encounter once: SAP HANA migrations, Pacemaker builds for high-availability HANA systems, cross-site LVM mirroring clusters, AIX application stress testing, and multi-stacking environments.
 
-**Senior Technical Lead & SRE** — Enterprise infrastructure at L4/L5 scale
+At Kyndryl I work as an AIX and Linux SME — handling L4/L5 Major Incidents, leading Technical Health Check engagements, and making sure SUSE environments stay healthy, compliant, and secure.
 
-| Domain | Technologies |
-|--------|-------------|
-| Unix/Linux | IBM AIX, SUSE Linux Enterprise, RHEL |
-| High Availability | Pacemaker, PowerHA, GPFS clusters |
-| Cloud | Microsoft Azure (enterprise migrations) |
-| Storage | SAN, NAS, GPFS parallel file systems |
-| Automation | Ansible, shell scripting, runbook automation |
-| ITSM | ITIL V3, incident/problem/change management |
+When something serious breaks across a global enterprise estate, I am usually the person on the call to work with the technical teams, client teams, management teams, and drive the resolution.
 
-This background directly informs how I build AI systems — reliability-first, failure-mode-aware, security-conscious.
+## AI Ecosystem
 
-## Current AI Products
+Over the last year I have been building AI systems on my own time, applying the same engineering rigour. I shipped multiple production products including: a real-time agent that monitors retail traders and flags behavioural patterns across 12 categories, a multilingual knowledge system that retrieves grounded answers from 1,984 documents in 4 languages, an AI report generation platform for Indian schools, a skill-validated hiring platform, a codebase analysis tool, and an AI operations platform managing 13 products autonomously.
 
-| Product | Domain | What |
-|---------|--------|------|
-| DisciplineM | FinTech | 6-engine AI behavioral coaching for F&O traders |
-| Bloometrics | EdTech | AI student assessments for K-12 schools |
-| VidyaSutra | EdTech | RAG over 496 Arthashastra verses, 4 languages |
-| HireGEN | HR-Tech | Skill-validated hiring via GitHub portfolio analysis |
-| AI-AppLens | DevTools | Two-pass codebase analysis (70% cost optimization) |
-| V-Office | Ops | 5 autonomous agents managing all products 24/7 |
+The thread connecting both worlds is the same: understand how things fail, build so problems surface early, and make sure what you ship stays working for the people who depend on it.
 
-## Technical Skills
+## Core Skills
 
-**AI/ML:** Claude API (Haiku/Sonnet/Opus), pgvector, Voyage AI, RAG systems, prompt engineering, model routing
+**Cloud & Enterprise Infrastructure:** Microsoft Azure (certified) — SAP-on-Azure, hybrid cloud operations across IBM Power, AIX, Linux, and Azure. 14 years of enterprise infrastructure at L4/L5 scale: performance tuning, capacity planning, cluster operations, Major Incident management.
 
-**Full-Stack:** Next.js, React, TypeScript, FastAPI (Python), Node.js, Express, Tailwind CSS
+**GenAI & Agentic Systems:** Claude API (Sonnet, Haiku, Opus), multi-agent workflow design and orchestration, human-in-the-loop guardrails, structured output validation and retry, prompt engineering, prompt caching, multi-model routing for cost control.
 
-**Database:** PostgreSQL (Neon, Supabase), pgvector, SQLite, Vercel KV
+**RAG & Semantic Search:** End-to-end retrieval-augmented generation pipelines — embedding model evaluation and selection, semantic chunking strategies, pgvector and Voyage AI, metadata-filtered retrieval, zero-hallucination citation enforcement.
 
-**Infrastructure:** AWS (Lightsail, EC2), Vercel, Render, PM2, Docker, Telegram Bot API
+**Software Development:** Python (FastAPI, async pipelines), TypeScript, Node.js, Next.js, React, PostgreSQL, Supabase. Production-grade testing, logging, and observability. REST API integration with enterprise systems.
 
-**Mobile:** React Native (Expo), Firebase Cloud Messaging, RevenueCat
+**Security & Responsible AI:** AES-256-GCM per-user credential encryption, JWT with access and refresh token rotation, audit trails, prompt injection awareness, no automated execution without explicit user confirmation.
+
+## Professional Experience
+
+### Senior Lead, IT Solutions — Kyndryl India Pvt Ltd
+*Bengaluru | Sep 2023 – Present*
+
+- L4/L5 escalation point for Major Incidents and Root Cause Analysis across IBM AIX and Linux estates at global enterprise scale
+- Chapter Lead for the UNIX Guild — technical capability building and knowledge sharing across engineering squads
+- Current project: IBM Spectrum Scale (GPFS) on RHEL plus Ansible automation for AIX/RHEL patching estates
+
+### Lead II, IT Solutions — Kyndryl India Pvt Ltd
+*Feb 2021 – Aug 2023*
+
+- L4 troubleshooting across AIX, SUSE Linux, HACMP, Pacemaker, VIOS, NIM, HMC, Azure environments
+- Supported the IBM-to-Kyndryl transformation: application analysis and capacity planning for new datacentre builds
+- Infrastructure solution design for global clients across IBM Power, AIX, Linux, Azure platforms
+
+### Infrastructure & Cloud Operations Specialist — Accenture
+*Mar 2017 – Feb 2021*
+
+- SAP HANA High Availability implementation on SUSE Linux using Pacemaker, Corosync, and STONITH fencing
+- SAP migration to Microsoft Azure — cloud migration support across enterprise SAP estates
+
+## AI Products Built
+
+| Product | Domain | What It Does |
+|---------|--------|-------------|
+| [DisciplineM](products/discipline-m.md) | FinTech | 6-engine AI behavioral coaching for F&O traders |
+| [Bloometrics](products/bloometrics.md) | EdTech | AI student assessments for K-12 schools |
+| [VidyaSutra](products/vidyasutra.md) | EdTech | RAG over 496 Arthashastra verses, 4 languages |
+| [HireGEN](products/hiregen.md) | HR-Tech | Skill-validated hiring via GitHub portfolio analysis |
+| [AI-AppLens](products/ai-applens.md) | DevTools | Two-pass codebase analysis (70% cost optimization) |
+| [V-Office](products/v-office.md) | Ops | 5 autonomous agents managing 13 products 24/7 |
+
+## Recognition
+
+- NVIDIA Inception Member (7 AI products registered)
+- DPIIT-Recognized Startup (Government of India)
+- OpenAI x Outskill Hackathon — Shortlisted (Top 1000 builders)
 
 ## Certifications
 
@@ -56,10 +81,3 @@ This background directly informs how I build AI systems — reliability-first, f
 - Microsoft Azure
 - ITIL V3 Foundation
 - IBM High Availability for AIX
-
-## Recognition
-
-- NVIDIA Inception Member (7 AI products registered)
-- DPIIT-Recognized Startup (Government of India)
-- 3 Indian Patents Filed (Trusted Execution Environment security)
-- OpenAI x Outskill Hackathon — Shortlisted (Top 1000 builders)

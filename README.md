@@ -31,7 +31,6 @@ I build AI-powered vertical SaaS products for Indian markets — FinTech, EdTech
 
 - **NVIDIA Inception** — Member (7 products registered with NVIDIA tech roadmap)
 - **DPIIT-Recognized Startup** — Government of India
-- **3 Indian Patents Filed** — Trusted Execution Environment security architectures
 - **OpenAI x Outskill Hackathon** — Shortlisted (Top 1000 builders, building HireGEN)
 - **KSP Datathon 2026** — Registered (Karnataka State Police AI challenge)
 
